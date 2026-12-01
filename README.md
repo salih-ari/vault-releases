@@ -1,4 +1,4 @@
-# Salih's Vault — indirmeler
+# Salih's Vault indirmeler
 
 Bu depoda yalnızca **kurulum dosyaları** var; kaynak kodu gizlidir.
 
