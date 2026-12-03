@@ -1,13 +1,13 @@
 # Salih's Vault indirmeler
 
-Bu depoda yalnızca **kurulum dosyaları** var; kaynak kodu gizlidir.
+Bu depoda yalnızca **kurulum dosyaları** bulunur
 
 ## Windows
 [Son sürüm](https://github.com/salih-ari/vault-releases/releases/latest) sayfasından `SalihsVault-Setup-x.y.z.exe` dosyasını indirip çalıştır.
 Kurulduktan sonra Vault yeni sürümleri kendisi indirir.
 
 ## Linux
-Terminale yapıştır:
+Terminalede:
 
 ```bash
 curl -fsSL https://github.com/salih-ari/vault-releases/releases/latest/download/install.sh | bash
